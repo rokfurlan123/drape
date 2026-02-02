@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml
+
+# Flutter / Dart
+.dart_tool/
+.buildlog/
+.packages
+.pub-cache/
+.pub/
+/build/
+android/.gradle/
+android/app/build/
+android/local.properties
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+
+# Android
+*.keystore
+key.properties
+
+# .NET
+**/bin/
+**/obj/
+
+# Logs
+*.log
+
+# Assets
+*.apk
+*.aab
+*.ipa

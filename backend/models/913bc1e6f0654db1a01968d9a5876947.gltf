@@ -1,0 +1,174 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "root",
+      "children": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    },
+    {
+      "name": "head",
+      "mesh": 0,
+      "translation": [0, 1.664, 0],
+      "scale": [0.168, 0.231, 0.151]
+    },
+    {
+      "name": "neck",
+      "mesh": 0,
+      "translation": [0, 1.508, 0],
+      "scale": [0.101, 0.081, 0.091]
+    },
+    {
+      "name": "chest",
+      "mesh": 0,
+      "translation": [0, 1.317, 0],
+      "scale": [0.374, 0.3, 0.187]
+    },
+    {
+      "name": "waist",
+      "mesh": 0,
+      "translation": [0, 1.05, 0],
+      "scale": [0.261, 0.234, 0.131]
+    },
+    {
+      "name": "pelvis",
+      "mesh": 0,
+      "translation": [0, 0.867, 0],
+      "scale": [0.308, 0.134, 0.169]
+    },
+    {
+      "name": "armL_upper",
+      "mesh": 0,
+      "translation": [-0.277, 1.297, 0],
+      "scale": [0.074, 0.341, 0.044]
+    },
+    {
+      "name": "armL_lower",
+      "mesh": 0,
+      "translation": [-0.277, 0.987, 0],
+      "scale": [0.061, 0.279, 0.036]
+    },
+    {
+      "name": "armR_upper",
+      "mesh": 0,
+      "translation": [0.277, 1.297, 0],
+      "scale": [0.074, 0.341, 0.044]
+    },
+    {
+      "name": "armR_lower",
+      "mesh": 0,
+      "translation": [0.277, 0.987, 0],
+      "scale": [0.061, 0.279, 0.036]
+    },
+    {
+      "name": "legL_thigh",
+      "mesh": 0,
+      "translation": [-0.108, 0.22, 0],
+      "scale": [0.1, 0.44, 0.06]
+    },
+    {
+      "name": "legL_calf",
+      "mesh": 0,
+      "translation": [-0.108, 0.62, 0],
+      "scale": [0.082, 0.36, 0.049]
+    },
+    {
+      "name": "legR_thigh",
+      "mesh": 0,
+      "translation": [0.108, 0.22, 0],
+      "scale": [0.1, 0.44, 0.06]
+    },
+    {
+      "name": "legR_calf",
+      "mesh": 0,
+      "translation": [0.108, 0.62, 0],
+      "scale": [0.082, 0.36, 0.049]
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.82,
+          0.75,
+          0.7,
+          1.0
+        ]
+      },
+      "extensions": {
+        "KHR_materials_unlit": {}
+      }
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_unlit"
+  ],
+  "buffers": [
+    {
+      "uri": "data:application/octet-stream;base64,AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAABAAIAAAACAAMAAQAFAAYAAQAGAAIABQAEAAcABQAHAAYABAAAAAMABAADAAcAAwACAAYAAwAGAAcABAAFAAEABAABAAAA",
+      "byteLength": 168
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 96,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 8,
+      "type": "VEC3",
+      "min": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ]
+}
