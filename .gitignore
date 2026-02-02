@@ -29,6 +29,11 @@ key.properties
 **/bin/
 **/obj/
 
+# Backend generated
+backend/uploads/
+backend/turntables/
+backend/models/
+
 # Logs
 *.log
 
